@@ -77,6 +77,7 @@
     ripgrep.enable = true;
     starship.enable = true;
     towncrier.enable = true;
+    visidata.enable = true;
     zellij.enable = true;
     zk.enable = true;
 
