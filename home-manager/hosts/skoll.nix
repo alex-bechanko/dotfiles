@@ -93,7 +93,7 @@
         {
           condition = "gitdir:~/Projects/github.com/alex-bechanko/";
           contents.user.email = "alexbechanko@gmail.com";
-          contents.core.sshCommand = "ssh -i ~/.ssh/alex-bechanko_ed25519";
+          contents.core.sshCommand = "ssh -i ~/.ssh/personal_github_id_ed25519";
         }
       ];
 
