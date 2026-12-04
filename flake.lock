@@ -284,11 +284,11 @@
         "plugins-which-key": "plugins-which-key"
       },
       "locked": {
-        "lastModified": 1792073096,
-        "narHash": "sha256-+feX0Iv6acfLvY5/2no9ZLhU400Fw7bnp7iEwgZSAFQ=",
+        "lastModified": 1796414827,
+        "narHash": "sha256-UGNZPHy3Ug24g7gVjk2K1sDIRdtavSRWLDFW7M6SA7s=",
         "owner": "alex-bechanko",
         "repo": "nvim",
-        "rev": "41f29678e59e65c11196f748def2ef40780accd5",
+        "rev": "15b3d74a1782e81e386557518cbbbbc28a572915",
         "type": "github"
       },
       "original": {
